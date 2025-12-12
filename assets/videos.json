@@ -1,0 +1,184 @@
+{
+  "categories": [
+    {
+      "name": "hands",
+      "displayName": "Mga Hampang Kamot",
+      "translation": "Finger Play",
+      "icon": "pan_tool",
+      "videos": [
+        {
+          "file": "ang_dyip_ni_juan.webm",
+          "title": "Ang Dyip ni Juan"
+        },
+        {
+          "file": "ini_ang_uma.webm",
+          "title": "Ini ang Uma"
+        }
+      ]
+    },
+    {
+      "name": "legends",
+      "displayName": "Ang Gintumaan sang Ngalan sang mga Lugar",
+      "translation": "Legends",
+      "icon": "auto_stories",
+      "videos": [
+        {
+          "file": "alimodian.webm",
+          "title": "Alimodian"
+        },
+        {
+          "file": "badiangan.webm",
+          "title": "Badiangan"
+        },
+        {
+          "file": "duenas.webm",
+          "title": "Dueñas"
+        },
+        {
+          "file": "jaro.webm",
+          "title": "Jaro"
+        }
+      ]
+    },
+    {
+      "name": "letters",
+      "displayName": "Mga Letra",
+      "translation": "Letters",
+      "icon": "abc",
+      "videos": [
+        {
+          "file": "letters_a_f.webm",
+          "title": "Letters A-F"
+        },
+        {
+          "file": "letters_g_l.webm",
+          "title": "Letters G-L"
+        },
+        {
+          "file": "letters_m_p.webm",
+          "title": "Letters M-P"
+        },
+        {
+          "file": "letters_q_z.webm",
+          "title": "Letters Q-Z"
+        }
+      ]
+    },
+    {
+      "name": "myths",
+      "displayName": "Mga Sugilanon sang Nagligad",
+      "translation": "Myths",
+      "icon": "castle",
+      "videos": [
+        {
+          "file": "ang_ginsuguran_sang_kalibutan.webm",
+          "title": "Ang Ginsuguran sang Kalibutan"
+        },
+        {
+          "file": "ang_napulo_ka_datu_sa_borneo.webm",
+          "title": "Ang Napulo ka Datu sa Borneo"
+        },
+        {
+          "file": "hinilawod.webm",
+          "title": "Hinilawod"
+        },
+        {
+          "file": "khan_laon.webm",
+          "title": "Khan Laon"
+        }
+      ]
+    },
+    {
+      "name": "numbers",
+      "displayName": "Mga Numero",
+      "translation": "Numbers",
+      "icon": "pin",
+      "videos": [
+        {
+          "file": "mga_numero_kag_duag.webm",
+          "title": "Mga Numero kag Duag"
+        }
+      ]
+    },
+    {
+      "name": "poems",
+      "displayName": "Mga Binalaybay",
+      "translation": "Poems",
+      "icon": "menu_book",
+      "videos": [
+        {
+          "file": "bugtaw.webm",
+          "title": "Bugtaw"
+        },
+        {
+          "file": "hangin.webm",
+          "title": "Hangin"
+        },
+        {
+          "file": "lamigas.webm",
+          "title": "Lamigas"
+        },
+        {
+          "file": "paghigugma.webm",
+          "title": "Paghigugma"
+        },
+        {
+          "file": "puluy-an.webm",
+          "title": "Puluy-an"
+        }
+      ]
+    },
+    {
+      "name": "songs",
+      "displayName": "Mga Kanta",
+      "translation": "Songs",
+      "icon": "music_note",
+      "videos": [
+        {
+          "file": "ang_akon_tagipusuon.webm",
+          "title": "Ang Akon Tagipusuon"
+        },
+        {
+          "file": "ang_diutay_nga_damang.webm",
+          "title": "Ang Diutay nga Damang"
+        },
+        {
+          "file": "mga_sapat.webm",
+          "title": "Mga Sapat"
+        },
+        {
+          "file": "pito_pito.webm",
+          "title": "Pito Pito"
+        }
+      ]
+    },
+    {
+      "name": "stories",
+      "displayName": "Mga Istorya",
+      "translation": "Stories",
+      "icon": "movie",
+      "videos": [
+        {
+          "file": "ang_leon_kag_ang_ilaga.webm",
+          "title": "Ang Leon kag ang Ilaga"
+        },
+        {
+          "file": "ang_subay_kag_ang_tibakla_p1.webm",
+          "title": "Ang Subay kag ang Tibakla (Part 1)"
+        },
+        {
+          "file": "ang_subay_kag_ang_tibakla_p2.webm",
+          "title": "Ang Subay kag ang Tibakla (Part 2)"
+        },
+        {
+          "file": "kapareho_sang_subay.webm",
+          "title": "Kapareho sang Subay"
+        },
+        {
+          "file": "kuneho_bao.webm",
+          "title": "Kuneho Bao"
+        }
+      ]
+    }
+  ]
+}
